@@ -1,0 +1,10 @@
+# Git Ignore Example
+
+# Ignore node_modules folder
+node_modules/
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore logs
+*.log
